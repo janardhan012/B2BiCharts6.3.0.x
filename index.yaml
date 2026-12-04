@@ -5,7 +5,7 @@ entries:
       charts.openshift.io/name: IBM Sterling B2B Integrator
     apiVersion: v2
     appVersion: 6.3.0.0
-    created: "2026-12-02T23:19:18.059052167-05:00"
+    created: "2026-12-04T01:55:43.955321492-05:00"
     dependencies:
     - alias: sch
       name: ibm-sch
@@ -36,7 +36,7 @@ entries:
       For additional details regarding install parameters check https://www.ibm.com/docs/en/b2b-integrator/6.2.2?topic=integrator-installing-sterling-b2b-using-certified-container.
       License By installing this product you accept the license terms https://ibm.biz/B2Bi_622_withRHO
       | https://ibm.biz/B2Bi_622_forRHO
-    digest: 70ae73a66eaec5069690098ae5306b21af72b925138a7a2bc272a9991ef8692e
+    digest: 02dc648381d6c83b49187e90293dbe0d1216ae5d50ccc1d60e424f397534fe4b
     home: https://www.ibm.com/docs/en/b2b-integrator/6.2.2
     icon: https://raw.githubusercontent.com/IBM/charts/master/logo/ibm-b2bi-icon.png
     keywords:
@@ -51,7 +51,7 @@ entries:
     - Automation
     - RHOCP
     - Other
-    kubeVersion: '>=1.29'
+    kubeVersion: '>=1.32'
     maintainers:
     - name: IBM
     name: ibm-b2bi-prod
@@ -64,7 +64,7 @@ entries:
       charts.openshift.io/name: IBM Sterling File Gateway
     apiVersion: v2
     appVersion: 6.3.0.0
-    created: "2026-12-02T23:19:18.080376941-05:00"
+    created: "2026-12-04T01:55:43.998750877-05:00"
     dependencies:
     - alias: sch
       name: ibm-sch
@@ -94,7 +94,7 @@ entries:
       check https://www.ibm.com/support/knowledgecenter/en/SS3JSW_6.2.2/installing/installing/integrator/InstallingCertifiedContainer.html.
       License By installing this product you accept the license terms https://ibm.biz/SFG_622_withRHO
       | https://ibm.biz/SFG_622_forRHO
-    digest: 4d867a2f0fb3b168a317efe6c9ed836d456e4c7647a3d0f6dae41efd5a9ed838
+    digest: c75131772a27f19b6314a0d12b50fc7671ed642548b99820128f9d4374d62461
     home: https://www.ibm.com/support/knowledgecenter/SS3JSW_6.2.2/kc_welcome_b2bi.html
     icon: https://raw.githubusercontent.com/IBM/charts/master/logo/ibm-sfg-icon.png
     keywords:
@@ -109,7 +109,7 @@ entries:
     - Automation
     - RHOCP
     - Other
-    kubeVersion: '>=1.29'
+    kubeVersion: '>=1.32'
     maintainers:
     - name: IBM
     name: ibm-sfg-prod
@@ -117,4 +117,4 @@ entries:
     urls:
     - ibm-sfg-prod-3.3.0.tgz
     version: 3.3.0
-generated: "2026-12-02T23:19:18.02013102-05:00"
+generated: "2026-12-04T01:55:43.91067741-05:00"
