@@ -5,7 +5,7 @@ entries:
       charts.openshift.io/name: IBM Sterling B2B Integrator
     apiVersion: v2
     appVersion: 6.3.0.0
-    created: "2026-12-07T00:07:43.062158698-05:00"
+    created: "2026-12-09T04:11:43.239125743-05:00"
     dependencies:
     - alias: sch
       name: ibm-sch
@@ -33,11 +33,11 @@ entries:
       companies to reduce costs by consolidating EDI and non-EDI any-to-any transmissions
       on a single B2B platform and helps automate B2B processes across enterprises,
       while providing governance and visibility over those processes. Documentation
-      For additional details regarding install parameters check https://www.ibm.com/docs/en/b2b-integrator/6.2.2?topic=integrator-installing-sterling-b2b-using-certified-container.
-      License By installing this product you accept the license terms https://ibm.biz/B2Bi_622_withRHO
-      | https://ibm.biz/B2Bi_622_forRHO
-    digest: 128ef0558bb466c288f62706e1a732e94ff1a054630ef876088dbbd1556c2e99
-    home: https://www.ibm.com/docs/en/b2b-integrator/6.2.2
+      For additional details regarding install parameters check https://www.ibm.com/docs/en/b2b-integrator/6.3.0?topic=integrator-installing-sterling-b2b-using-certified-container.
+      License By installing this product you accept the license terms https://ibm.biz/B2Bi_630_withRHO
+      | https://ibm.biz/B2Bi_630_forRHO
+    digest: ef2bf92b47136bfec6aa4c8e1ba5f6764be1a26b0912b7f902728a3f0de315b6
+    home: https://www.ibm.com/docs/en/b2b-integrator/6.3.0
     icon: https://raw.githubusercontent.com/IBM/charts/master/logo/ibm-b2bi-icon.png
     keywords:
     - b2bi
@@ -64,7 +64,7 @@ entries:
       charts.openshift.io/name: IBM Sterling File Gateway
     apiVersion: v2
     appVersion: 6.3.0.0
-    created: "2026-12-07T00:07:43.080795678-05:00"
+    created: "2026-12-09T04:11:43.267541091-05:00"
     dependencies:
     - alias: sch
       name: ibm-sch
@@ -91,11 +91,11 @@ entries:
       companies to consolidate all their internet-based file transfers on a single
       edge gateway, which helps secure your B2B collaboration network and the data
       flowing through it. Documentation For additional details regarding install parameters
-      check https://www.ibm.com/support/knowledgecenter/en/SS3JSW_6.2.2/installing/installing/integrator/InstallingCertifiedContainer.html.
-      License By installing this product you accept the license terms https://ibm.biz/SFG_622_withRHO
-      | https://ibm.biz/SFG_622_forRHO
-    digest: 49e87e9f287cee0c7ea425d1bfe9ff5b4bb248bda69278d735a123d69f514f01
-    home: https://www.ibm.com/support/knowledgecenter/SS3JSW_6.2.2/kc_welcome_b2bi.html
+      check https://www.ibm.com/support/knowledgecenter/en/SS3JSW_6.3.0/installing/installing/integrator/InstallingCertifiedContainer.html.
+      License By installing this product you accept the license terms https://ibm.biz/SFG_630_withRHO
+      | https://ibm.biz/SFG_630_forRHO
+    digest: 7dc7f7cfcdd497f346c9b84e0875ad85fae8edd7c5804c1385e5c2d3a1c227b0
+    home: https://www.ibm.com/support/knowledgecenter/SS3JSW_6.3.0/kc_welcome_b2bi.html
     icon: https://raw.githubusercontent.com/IBM/charts/master/logo/ibm-sfg-icon.png
     keywords:
     - sfg
@@ -117,4 +117,4 @@ entries:
     urls:
     - ibm-sfg-prod-3.3.0.tgz
     version: 3.3.0
-generated: "2026-12-07T00:07:43.017490639-05:00"
+generated: "2026-12-09T04:11:43.21531397-05:00"
