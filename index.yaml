@@ -5,7 +5,7 @@ entries:
       charts.openshift.io/name: IBM Sterling B2B Integrator
     apiVersion: v2
     appVersion: 6.3.0.0
-    created: "2026-12-31T23:15:33.206488922-05:00"
+    created: "2027-01-01T23:13:30.420790013-05:00"
     dependencies:
     - alias: sch
       name: ibm-sch
@@ -36,7 +36,7 @@ entries:
       For additional details regarding install parameters check https://www.ibm.com/docs/en/b2b-integrator/6.3.0?topic=integrator-installing-sterling-b2b-using-certified-container.
       License By installing this product you accept the license terms https://ibm.biz/B2Bi_630_withRHO
       | https://ibm.biz/B2Bi_630_forRHO
-    digest: e72d5a76968d69abc348d8f21d9416743cd6d32a22729823883d7f5dfe8b512b
+    digest: 0328f226603049f1d93802c9779a331b4a59718f562c096e3fe24c9856e6d689
     home: https://www.ibm.com/docs/en/b2b-integrator/6.3.0
     icon: https://raw.githubusercontent.com/IBM/charts/master/logo/ibm-b2bi-icon.png
     keywords:
@@ -64,7 +64,7 @@ entries:
       charts.openshift.io/name: IBM Sterling File Gateway
     apiVersion: v2
     appVersion: 6.3.0.0
-    created: "2026-12-31T23:15:33.221284798-05:00"
+    created: "2027-01-01T23:13:30.475330151-05:00"
     dependencies:
     - alias: sch
       name: ibm-sch
@@ -94,7 +94,7 @@ entries:
       check https://www.ibm.com/support/knowledgecenter/en/SS3JSW_6.3.0/installing/installing/integrator/InstallingCertifiedContainer.html.
       License By installing this product you accept the license terms https://ibm.biz/SFG_630_withRHO
       | https://ibm.biz/SFG_630_forRHO
-    digest: 70680dda8d6e40bfe7a1b0d856417cc79af2cd801a0607b7dcdbd7000200aafc
+    digest: 5034933f7c8879c05b25fc8cc866ab40f0313280ad5f9bdd52343717c69ad92b
     home: https://www.ibm.com/support/knowledgecenter/SS3JSW_6.3.0/kc_welcome_b2bi.html
     icon: https://raw.githubusercontent.com/IBM/charts/master/logo/ibm-sfg-icon.png
     keywords:
@@ -117,4 +117,4 @@ entries:
     urls:
     - ibm-sfg-prod-3.3.0.tgz
     version: 3.3.0
-generated: "2026-12-31T23:15:33.190944269-05:00"
+generated: "2027-01-01T23:13:30.389829514-05:00"
